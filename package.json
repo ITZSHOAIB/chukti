@@ -90,7 +90,7 @@
     "Hardhat cucumber"
   ],
   "lint-staged": {
-    "*": ["pnpm lint"]
+    "*": ["pnpm lint --no-errors-on-unmatched"]
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm lint-staged"
