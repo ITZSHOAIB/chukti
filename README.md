@@ -1,7 +1,9 @@
 # Chukti 🚀
 
-> **⚠️ Important Note: Chukti is a work in progress.**  
-> We are actively developing and improving the library. Some features may be incomplete or subject to change. We appreciate your understanding and welcome any feedback or contributions.
+> [!WARNING]
+> **Chukti is no longer maintained.** There will be no new features, fixes or security updates. New Forge + Anvil projects currently fail to start.
+>
+> For new projects, use the tests built into [Hardhat 3](https://hardhat.org/docs/guides/testing) or [Foundry](https://getfoundry.sh/forge/testing).
 
 **Chukti** is a powerful library designed to simplify the process of testing smart contracts using Cucumber's human-readable Gherkin syntax. With Chukti, you can write end-to-end tests for your smart contracts in a language that everyone on your team can understand, from developers to non-technical stakeholders.
 
@@ -21,9 +23,9 @@ For comprehensive documentation, visit the [Chukti Documentation](https://chukti
 
 Chukti supports both `Hardhat + Viem` and `Forge + Anvil` project setups. You can choose the type of project you want to initialize during the setup process.
 
-## Contributing 🤝
+## Contributing
 
-We welcome contributions from the community! If you have any ideas or suggestions, please open an issue or a pull request. Please see the [CONTRIBUTING.md](.github/CONTRIBUTING.md) file for detailed guidelines on how to contribute.
+Chukti no longer accepts issues or pull requests. You are welcome to fork it under the MIT License.
 
 ## License 📜
 
