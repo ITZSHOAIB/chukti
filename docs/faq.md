@@ -93,8 +93,8 @@ Yes, you can customize the step definitions by creating your own in the `support
 
 ### How can I contribute to Chukti?
 
-We welcome contributions from the community! If you have any ideas, suggestions, or bug reports, please open an issue or a pull request on our [GitHub repository](https://github.com/ITZSHOAIB/chukti).
+Chukti is no longer maintained and does not accept issues or pull requests. You are welcome to fork the [GitHub repository](https://github.com/ITZSHOAIB/chukti) under the MIT License.
 
 ### Where can I get help?
 
-If you need help, you can check out our documentation or open an issue on our [GitHub repository](https://github.com/ITZSHOAIB/chukti).
+This documentation stays available for existing projects, but there is no active support.
